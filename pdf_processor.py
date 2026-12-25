@@ -1,11 +1,12 @@
 import pymupdf 
 
 def extract_text(pdf_path):
-    document = pymupdf.open(pdf_path)git rm -r --cached myenv
+    document = pymupdf.open(pdf_path)
     extracted_text=""
 
-    for page in document:
-        extracted_text+=page.get_text()
+    for page_number,page in enumerate(document,start=1):
+        page_text=page.get_text()
+        extracted_text += f"\n--- Page {page_number} ---\n{page_text}"
 
     document.close()
     return extracted_text
