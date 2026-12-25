@@ -1,0 +1,16 @@
+# Virtual environment
+myenv/
+
+# API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Sample legal documents
+old_law.pdf
+new_law.pdf
